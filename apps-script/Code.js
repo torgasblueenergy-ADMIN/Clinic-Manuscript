@@ -38,7 +38,7 @@ const EMAIL_BACKUP_APPROVER = EMAIL_TORGAS;
 // 3. IDENTITAS PENGIRIM & ALAMAT WEB
 const SENDER_NAME = "Clinic Manuscript FPIK Unpad";
 const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzHNzbiKrz7EcXrRau_7ifQZXApXLS2QcreGctpNSCW6h3ZrBIYwPAERQzr4J2mpXOU/exec";
-const SITE_URL    = "https://torgasblueenergy-admin.github.io/aquascience-review/";
+const SITE_URL    = "https://torgasblueenergy-admin.github.io/Clinic-Manuscript/";
 
 // 4. ATURAN WAKTU
 const REVIEW_DAYS          = 14; // tenggat review sejak naskah dikirim ke reviewer
