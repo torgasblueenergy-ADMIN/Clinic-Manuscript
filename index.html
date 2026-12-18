@@ -2874,11 +2874,11 @@
                 </div>
 
                 <div className="relative z-10 max-w-md w-full bg-[#ffffff]/85 backdrop-blur-md border border-[#ffffff]/70 p-6 sm:p-10 shadow-2xl">
-                  <div className="flex items-center gap-3 mb-6">
-                    <img src={LOGO_UNPAD} alt="Logo Universitas Padjadjaran" className="h-14 sm:h-16 w-auto object-contain" onError={(e) => (e.currentTarget.style.display = "none")} />
-                    <div className="w-11 h-11 sm:w-12 sm:h-12 bg-[#004b8e] text-[#ffffff] flex items-center justify-center shadow-sm">
-                      <ShieldCheckIcon className="w-6 h-6" />
-                    </div>
+                  {/* Baris 3 logo (tinggi sama): UNPAD, FPIK UNPAD, TORGAS */}
+                  <div className="flex items-center gap-3 sm:gap-4 mb-6">
+                    <img src={LOGO_UNPAD} alt="Logo Universitas Padjadjaran" className="h-12 sm:h-14 w-auto object-contain" onError={(e) => (e.currentTarget.style.display = "none")} />
+                    <img src={LOGO_FPIK_UNPAD} alt="Logo FPIK Unpad" className="h-12 sm:h-14 w-auto object-contain" onError={(e) => (e.currentTarget.style.display = "none")} />
+                    <img src={LOGO_TORGAS_BLUE_ENERGY} alt="Logo Torgas Blue Energy" className="h-12 sm:h-14 w-auto object-contain" onError={(e) => (e.currentTarget.style.display = "none")} />
                   </div>
                   <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#000000] mb-2">{isEn ? "Reviewer & Admin Portal" : "Portal Reviewer & Admin"}</h1>
                   <p className="text-xs text-[#444444] mb-6 leading-relaxed">
